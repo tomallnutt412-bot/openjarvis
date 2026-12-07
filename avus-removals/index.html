@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <!-- =========================================================
+       Avus Removals — single-page marketing site
+       Static HTML/CSS/JS. No build step required.
+       ========================================================= -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Flag JS early so scroll-reveal styles only apply when JS can reveal them -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Primary SEO -->
+  <title>Avus Removals | Trusted Removals in Gosport, Fareham &amp; Portsmouth since 1998</title>
+  <meta name="description" content="Owner-supervised home and office removals in Gosport, Fareham and Portsmouth since 1998. Fully insured, packing, storage, piano moves and UK-wide removals. Free no-obligation survey — call 023 9250 2955.">
+  <link rel="canonical" href="https://www.avusremovals.co.uk/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0d1b2e">
+  <meta name="format-detection" content="telephone=yes">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Avus Removals">
+  <meta property="og:title" content="Avus Removals — Careful, owner-supervised removals since 1998">
+  <meta property="og:description" content="Home, office, packing, storage and piano removals across Gosport, Fareham, Portsmouth and the UK. Free no-obligation survey.">
+  <meta property="og:url" content="https://www.avusremovals.co.uk/">
+  <meta property="og:image" content="https://www.avusremovals.co.uk/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (display serif) + Inter (text). Preconnect for speed. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured data: helps Google show business details in local search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
+    "name": "Avus Removals",
+    "alternateName": "Av-us Removals",
+    "url": "https://www.avusremovals.co.uk/",
+    "telephone": "+44 23 9250 2955",
+    "foundingDate": "1998",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15 West Croft Road",
+      "addressLocality": "Gosport",
+      "addressRegion": "Hampshire",
+      "postalCode": "PO12 3LR",
+      "addressCountry": "GB"
+    },
+    "areaServed": ["Gosport", "Fareham", "Portsmouth", "Hampshire", "United Kingdom"],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+    },
+    "makesOffer": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Home removals"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Man and van"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Office and business removals"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Packing service"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Storage"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Piano removals"}}
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================================================
+       1. STICKY HEADER
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Avus Removals — back to top">
+        <!-- Monogram mark -->
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M11 29 L20 10 L29 29" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+          <path d="M14.5 22 H25.5" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">
+          <span class="logo-name">Avus</span>
+          <span class="logo-sub">Removals · Est. 1998</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Avus</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#storage">Storage</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li class="nav-mobile-only"><a href="#quote">Get a free quote</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+442392502955" aria-label="Call Avus Removals on 023 9250 2955">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="currentColor"/></svg>
+          <span>023 9250 2955</span>
+        </a>
+        <a class="btn btn-gold btn-sm header-cta" href="#quote">Get Free Quote</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =========================================================
+         2. HERO
+         Background photo: img/hero.jpg (falls back to a navy gradient)
+         ========================================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light reveal">Gosport · Fareham · Portsmouth · UK-wide</p>
+          <h1 id="hero-title" class="reveal">Your home, moved with <em>genuine care.</em></h1>
+          <p class="hero-lead reveal">
+            A trusted local removals company since 1998. Every move is supervised by the owner,
+            fully insured, and handled by a team who treat your belongings as their own.
+          </p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-gold btn-lg" href="#quote">Get your free quote</a>
+            <a class="btn btn-ghost-light btn-lg" href="tel:+442392502955">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="currentColor"/></svg>
+              Call 023 9250 2955
+            </a>
+          </div>
+          <a class="hero-rating reveal" href="#reviews">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span><strong>9.4/10</strong> from 48+ Google reviews</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. TRUST BAR
+         ========================================================= -->
+    <section class="trust-bar" aria-label="Why customers trust us">
+      <div class="container">
+        <ul class="trust-list">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span><strong>Established 1998</strong><small>25+ years locally</small></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/></svg>
+            <span><strong>Fully Insured</strong><small>Peace of mind</small></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+            <span><strong>Owner Supervised</strong><small>On every move</small></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h6M9 3h6v4H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 13l2 2 4-4"/></svg>
+            <span><strong>Free Survey</strong><small>No obligation</small></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+            <span><strong>48+ Google Reviews</strong><small>Rated 9.4/10</small></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SERVICES
+         ========================================================= -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Our services</p>
+          <h2 id="services-title">Everything your move needs, under one roof</h2>
+          <p class="section-lead">From a single item to a full family home or a busy office, we tailor every move to you — with the same care whatever the size.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+            <h3>Home Removals</h3>
+            <p>Full house moves, flats and single items. Carefully planned, protected and placed in the right rooms at the other end.</p>
+            <a class="card-link" href="#quote" data-move-type="Home removal">Get a quote <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+            <h3>Man &amp; Van</h3>
+            <p>A flexible, cost-effective option for smaller moves, student moves, deliveries and those few larger pieces.</p>
+            <a class="card-link" href="#quote" data-move-type="Man & Van">Get a quote <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></div>
+            <h3>Office &amp; Business</h3>
+            <p>Organised commercial relocations planned around your working hours to keep disruption to a minimum.</p>
+            <a class="card-link" href="#quote" data-move-type="Office / business removal">Get a quote <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
+            <h3>Packing Service</h3>
+            <p>Full or part packing by experienced hands, with all packing materials included — so you can focus on everything else.</p>
+            <a class="card-link" href="#quote" data-move-type="Packing service">Get a quote <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.5"/></svg></div>
+            <h3>Secure Storage</h3>
+            <p>Short or longer-term storage through our secure partner facility, with 24/7 access to your belongings.</p>
+            <a class="card-link" href="#storage">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v10H3z"/><path d="M6 15v4M18 15v4"/><path d="M7 5v6M10 5v6M14 5v6M17 5v6"/></svg></div>
+            <h3>Piano Removals</h3>
+            <p>Uprights and other pianos moved safely by a team that knows how to handle heavy, delicate and valuable instruments.</p>
+            <a class="card-link" href="#quote" data-move-type="Piano removal">Get a quote <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. WHY CHOOSE AVUS
+         Side photo: img/why.jpg (falls back to a navy panel)
+         ========================================================= -->
+    <section class="section section-cream" id="why" aria-labelledby="why-title">
+      <div class="container why-grid">
+        <div class="why-media reveal" aria-hidden="true">
+          <div class="why-photo"></div>
+          <div class="why-badge">
+            <span class="why-badge-year">1998</span>
+            <span class="why-badge-label">Moving local families<br>for over 25 years</span>
+          </div>
+        </div>
+
+        <div class="why-copy">
+          <header class="reveal">
+            <p class="eyebrow">Why choose Avus</p>
+            <h2 id="why-title">The personal service of a local firm. The standards of the best.</h2>
+          </header>
+
+          <ul class="why-list">
+            <li class="reveal">
+              <span class="why-num">01</span>
+              <div>
+                <h3>Owner-supervised, every time</h3>
+                <p>Your move isn't handed off. The owner is involved from survey to the last box — so the standard never slips.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="why-num">02</span>
+              <div>
+                <h3>A reputation built since 1998</h3>
+                <p>More than 25 years of moving people across Gosport, Fareham and Portsmouth, and recommended by local estate agents.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="why-num">03</span>
+              <div>
+                <h3>Fully insured, handled with care</h3>
+                <p>Furniture is protected, boxes are labelled and everything goes into the right room — with full insurance for peace of mind.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="why-num">04</span>
+              <div>
+                <h3>Available 7 days a week</h3>
+                <p>Weekday, weekend, planned months ahead or needed at short notice — we'll always do our best to fit around you.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROCESS
+         ========================================================= -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2 id="process-title">A calm, simple move in four steps</h2>
+        </header>
+
+        <ol class="process">
+          <li class="process-step reveal">
+            <span class="process-num">1</span>
+            <h3>Get in touch</h3>
+            <p>Call us or send a quick enquiry with your dates and addresses.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="process-num">2</span>
+            <h3>Free survey</h3>
+            <p>We arrange a free, no-obligation survey to understand exactly what's moving.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="process-num">3</span>
+            <h3>Your tailored quote</h3>
+            <p>A clear quote for your move, plus any packing or storage you need.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="process-num">4</span>
+            <h3>Moving day</h3>
+            <p>Our owner-supervised team arrives on time and takes care of everything.</p>
+          </li>
+        </ol>
+
+        <div class="center-cta reveal">
+          <a class="btn btn-navy" href="#quote">Book your free survey</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. TESTIMONIALS — real Google reviews
+         ========================================================= -->
+    <section class="section section-navy" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews-head">
+          <header class="reveal">
+            <p class="eyebrow eyebrow-light">Customer reviews</p>
+            <h2 id="reviews-title">Trusted by local families, in their own words</h2>
+          </header>
+
+          <!-- Google rating badge -->
+          <a class="google-badge reveal" href="https://www.google.com/search?q=Avus+Removals+Gosport+reviews" target="_blank" rel="noopener">
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true">
+              <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.1C12.4 13.7 17.7 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.7 6c4.5-4.1 7.1-10.2 7.1-17.4z"/>
+              <path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.7l7.9-6.1z"/>
+              <path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.2 1.5-5 2.3-8.2 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/>
+            </svg>
+            <div class="google-badge-body">
+              <span class="google-badge-label">Google Reviews</span>
+              <span class="google-badge-score">9.4<small>/10</small></span>
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span class="google-badge-count">Based on 48+ reviews</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Featured review -->
+        <figure class="review-featured reveal">
+          <svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22C0 9.6 6.4 2.2 19.2 0l2 4.6C14 6.6 10.6 11 10.4 17.6H20V36H0zm28 0V22C28 9.6 34.4 2.2 47.2 0l2 4.6C42 6.6 38.6 11 38.4 17.6H48V36H28z" fill="currentColor"/></svg>
+          <blockquote>
+            <p>Chris came to our rescue when AnyVan let us down on the morning of a move to London. Within 30 minutes he was at ours helping us! Nothing was too much trouble for him, he was really reasonably priced, friendly and just a lovely gentleman.</p>
+          </blockquote>
+          <figcaption>
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span>Verified Google review</span>
+          </figcaption>
+        </figure>
+
+        <!-- Review grid -->
+        <div class="reviews-grid">
+          <figure class="review-card reveal">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>Chris and his team were fantastic from start to finish. They moved us from a top floor flat with no lift quickly, efficiently and were friendly throughout. They made moving home a breeze and took so much stress out of the day. All of our possessions were handled with care.</p></blockquote>
+            <figcaption>Google review</figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>Absolutely amazing, Chris and his guys were excellent, went above and beyond for me on what was a very stressful house move, nothing was too much trouble for them and I didn’t feel rushed at all.</p></blockquote>
+            <figcaption>Google review</figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>We used Chris and his team for our move out of a flat into a house and I was very impressed. Great communication before and on the day. Moved us out in around an hour and back into the new place just as quick. No damages and all boxes and furniture into the right rooms with no fuss.</p></blockquote>
+            <figcaption>Google review</figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>An outstanding removals service… Exceptional value for money… Would fully recommend.</p></blockquote>
+            <figcaption><strong>Andrew Stancliffe</strong> · Gosport</figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>Would use again without hesitation. Chris arrived on time and worked tirelessly… A pleasure to work with.</p></blockquote>
+            <figcaption><strong>Nathaniel</strong> · Wickham</figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote><p>Mr Chris and his team were both punctual and reliable. I highly recommend this service.</p></blockquote>
+            <figcaption>Google review</figcaption>
+          </figure>
+        </div>
+
+        <div class="center-cta reveal">
+          <a class="btn btn-gold" href="#quote">Join our happy customers — get a free quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. STORAGE HIGHLIGHT
+         Photo: img/storage.jpg (falls back to a navy panel)
+         ========================================================= -->
+    <section class="section" id="storage" aria-labelledby="storage-title">
+      <div class="container storage-grid">
+        <div class="storage-copy">
+          <header class="reveal">
+            <p class="eyebrow">Storage</p>
+            <h2 id="storage-title">Secure storage, whenever you need it</h2>
+          </header>
+          <p class="reveal">Completion dates don't always line up, and sometimes you simply need a little more space. Through our trusted storage partner, your belongings are kept safe for as long as you need — and we can collect, store and deliver as part of one seamless move.</p>
+          <ul class="tick-list reveal">
+            <li>Secure partner facility</li>
+            <li>24/7 access to your belongings</li>
+            <li>Short or longer-term storage</li>
+            <li>Collection and delivery by our own team</li>
+          </ul>
+          <div class="reveal">
+            <a class="btn btn-navy" href="#quote" data-move-type="Storage">Ask about storage</a>
+          </div>
+        </div>
+        <div class="storage-media reveal" aria-hidden="true">
+          <div class="storage-photo"></div>
+          <div class="storage-chip"><strong>24/7</strong> access</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. ABOUT
+         ========================================================= -->
+    <section class="section section-cream" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <header class="reveal">
+            <p class="eyebrow">About Avus</p>
+            <h2 id="about-title">A local, family-feel business — since 1998</h2>
+          </header>
+          <p class="about-lead reveal">Avus Removals (also known as Av-us Removals) has been helping people move home and business from our base in Gosport since 1998.</p>
+          <p class="reveal">In that time we've built our reputation the old-fashioned way: by turning up on time, working hard, and treating every home with respect. Many of our customers come to us through word of mouth and through the local estate agents who recommend us.</p>
+          <p class="reveal">Our customers know us by name. Every move is supervised by the owner, so you get one consistent, accountable point of contact — and a team that genuinely cares how your day goes. Whether you're moving across Gosport or across the country, you'll get the same calm, careful service.</p>
+          <div class="about-ctas reveal">
+            <a class="btn btn-navy" href="#quote">Arrange a free survey</a>
+            <a class="btn btn-text" href="tel:+442392502955">or call 023 9250 2955</a>
+          </div>
+        </div>
+
+        <aside class="about-facts reveal" aria-label="At a glance">
+          <dl>
+            <div><dt>Established</dt><dd>1998</dd></div>
+            <div><dt>Based in</dt><dd>Gosport, Hampshire</dd></div>
+            <div><dt>Covering</dt><dd>Gosport, Fareham, Portsmouth, surrounding towns &amp; UK-wide</dd></div>
+            <div><dt>Available</dt><dd>7 days a week</dd></div>
+            <div><dt>Every move</dt><dd>Owner-supervised &amp; fully insured</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. FAQ — native <details> for accessibility
+         ========================================================= -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <header class="faq-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions we're often asked</h2>
+          <p>Can't see your question? We're happy to talk it through.</p>
+          <a class="btn btn-navy" href="tel:+442392502955">Call 023 9250 2955</a>
+        </header>
+
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>How much will my move cost?</summary>
+            <p>Every move is different, so we offer a free, no-obligation survey. Once we understand what's moving, access at both properties and any packing or storage you need, we'll give you a clear quote for your move.</p>
+          </details>
+          <details class="reveal">
+            <summary>Are you insured?</summary>
+            <p>Yes. Avus Removals is fully insured, and every move is supervised by the owner to make sure your belongings are handled with care from start to finish.</p>
+          </details>
+          <details class="reveal">
+            <summary>Which areas do you cover?</summary>
+            <p>We're based in Gosport and regularly move customers across Gosport, Fareham, Portsmouth and the surrounding towns. We also carry out long-distance removals throughout the UK.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can you pack for me?</summary>
+            <p>Absolutely. We offer a full packing service or part packing — for example just the kitchen or fragile items. All packing materials are included.</p>
+          </details>
+          <details class="reveal">
+            <summary>What if my completion dates don't line up?</summary>
+            <p>We can store your belongings through our secure storage partner, with 24/7 access, then deliver everything to your new home when you're ready.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do you work evenings and weekends?</summary>
+            <p>We're available 7 days a week, so we can work around your completion date, your job and your family.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can you move a piano?</summary>
+            <p>Yes — piano removals are one of our specialist services. Let us know the type of piano and the access at both properties and we'll plan the move accordingly.</p>
+          </details>
+          <details class="reveal">
+            <summary>How far in advance should I book?</summary>
+            <p>As soon as you have a likely moving date, get in touch so we can hold it for you. If you need help at short notice, call us — we'll always do our best to help.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         11. QUOTE FORM + CONTACT
+         Form posts to the endpoint in data-endpoint (see README).
+         ========================================================= -->
+    <section class="section section-navy quote-section" id="quote" aria-labelledby="quote-title">
+      <div class="container quote-grid">
+        <div class="quote-intro">
+          <p class="eyebrow eyebrow-light reveal">Free, no-obligation quote</p>
+          <h2 id="quote-title" class="reveal">Let's plan your move</h2>
+          <p class="reveal">Tell us a little about your move and we'll be in touch to arrange your free survey. Prefer to talk? We're always happy to chat.</p>
+
+          <ul class="contact-list reveal">
+            <li>
+              <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="currentColor" stroke="none"/></svg></span>
+              <div><small>Office</small><a href="tel:+442392502955">023 9250 2955</a></div>
+            </li>
+            <li>
+              <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+              <div><small>Mobile</small><a href="tel:+447776103816">07776 103816</a></div>
+            </li>
+            <li>
+              <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><small>Address</small><address>15 West Croft Road, Gosport,<br>Hampshire PO12 3LR</address></div>
+            </li>
+            <li>
+              <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><small>Availability</small><span>7 days a week</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="quote-card reveal">
+          <form class="quote-form" id="quote-form" name="quote" method="POST" data-netlify="true" netlify-honeypot="company" data-endpoint="" novalidate>
+            <input type="hidden" name="form-name" value="quote">
+            <!-- Honeypot: hidden from people, catches spam bots -->
+            <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+
+            <h3>Request your free quote</h3>
+            <p class="form-note">We usually reply the same day. Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full name <span aria-hidden="true">*</span></label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone <span aria-hidden="true">*</span></label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email <span aria-hidden="true">*</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="f-type">Move type <span aria-hidden="true">*</span></label>
+                <select id="f-type" name="move_type" required>
+                  <option value="">Please choose…</option>
+                  <option>Home removal</option>
+                  <option>Man &amp; Van</option>
+                  <option>Office / business removal</option>
+                  <option>Packing service</option>
+                  <option>Storage</option>
+                  <option>Piano removal</option>
+                  <option>Long-distance / UK move</option>
+                  <option>Other</option>
+                </select>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-from">Moving from</label>
+                <input id="f-from" name="moving_from" type="text" placeholder="Town or postcode">
+              </div>
+              <div class="field">
+                <label for="f-to">Moving to</label>
+                <input id="f-to" name="moving_to" type="text" placeholder="Town or postcode">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-date">Preferred moving date</label>
+              <input id="f-date" name="preferred_date" type="date">
+            </div>
+
+            <div class="field">
+              <label for="f-msg">Anything else we should know?</label>
+              <textarea id="f-msg" name="message" rows="4" placeholder="E.g. property size, access, stairs, large or fragile items"></textarea>
+            </div>
+
+            <button class="btn btn-gold btn-lg btn-block" type="submit">Send my enquiry</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <p class="form-reassure">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              Your details are only used to respond to your enquiry.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       12. FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo logo-light" aria-label="Avus Removals — back to top">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M11 29 L20 10 L29 29" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M14.5 22 H25.5" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">
+            <span class="logo-name">Avus</span>
+            <span class="logo-sub">Removals · Est. 1998</span>
+          </span>
+        </a>
+        <p>Careful, owner-supervised removals across Gosport, Fareham, Portsmouth and the UK since 1998.</p>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Home removals</a></li>
+          <li><a href="#services">Man &amp; Van</a></li>
+          <li><a href="#services">Office &amp; business</a></li>
+          <li><a href="#services">Packing</a></li>
+          <li><a href="#storage">Storage</a></li>
+          <li><a href="#services">Piano removals</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why">Why Avus</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#quote">Free quote</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><a href="tel:+442392502955">023 9250 2955</a></li>
+          <li><a href="tel:+447776103816">07776 103816</a></li>
+          <li><address>15 West Croft Road<br>Gosport, Hampshire<br>PO12 3LR</address></li>
+          <li>Open 7 days a week</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Avus Removals. All rights reserved.</p>
+      <p>Fully insured · Established 1998 · Gosport, Hampshire</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky action bar (call + quote) -->
+  <div class="mobile-bar" aria-label="Quick contact">
+    <a href="tel:+442392502955" class="mobile-bar-call">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="currentColor"/></svg>
+      Call now
+    </a>
+    <a href="#quote" class="mobile-bar-quote">Free quote</a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
